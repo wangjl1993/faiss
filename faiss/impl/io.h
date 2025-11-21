@@ -21,7 +21,8 @@
 #include <cstdio>
 #include <string>
 #include <vector>
-
+#include <cerrno>
+#include <cstring>
 namespace faiss {
 
 struct IOReader {
